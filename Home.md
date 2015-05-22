@@ -32,13 +32,16 @@ EtherEncLib by other hand, take more agressive approach and make partitions for 
 ![EtherEncLib ENC28J60 RAM usage](http://www.seriallink.com.br/lab/Arduino/enc28j60_7.jpg)
 
 For documentation sake, I have made following organization to enc28's 8k RAM:
-1) 0H ~ 800H (2K) - RX FIFO (CYCLIC)
-2) 802H ~ 1000H (2K-1byte) - TX FIFO (FLAT)
-3) 1002H ~ 1401H - Socket RX Bank 0 (FLAT)
-4) 1402H ~ 1801H - Socket RX Bank 1 (not used yet) (FLAT)
-5) 1803H ~ 1C02H - Socket TX Bank 0 (FLAT)
-6) 1C03H ~ 1FFEH - Socket TX Bank 1 (not used yet) (FLAT)
+
+1. 0H ~ 800H (2K) - RX FIFO (CYCLIC)
+2. 802H ~ 1000H (2K-1byte) - TX FIFO (FLAT)
+3. 1002H ~ 1401H - Socket RX Bank 0 (FLAT)
+4. 1402H ~ 1801H - Socket RX Bank 1 (not used yet) (FLAT)
+5. 1803H ~ 1C02H - Socket TX Bank 0 (FLAT)
+6. 1C03H ~ 1FFEH - Socket TX Bank 1 (not used yet) (FLAT)
+
 Total 8K EEPROM used ONLY by this library!
+
 Obs: Errata 7b has lots of issues about this addresses. I have made them by the book!
 
 Renato Aloi (May 2015)
