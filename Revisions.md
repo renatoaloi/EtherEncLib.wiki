@@ -1,6 +1,6 @@
-### Revision History
+## Revision History
 
-**Initial version**
+### Initial version (actual master branch)
 
 Description :: HTTP 1.0/1.1 GET/POST Listener for web browsing integration.
 
@@ -33,13 +33,13 @@ Description :: HTTP 1.0/1.1 GET/POST Listener for web browsing integration.
     - Only FIN+ACK arriving from other ports will be handled
   - UDP NOT implemented
 
-**REV 3 **
+### REV 3 - actual enc28coremerge branch
 
 - New version! Now using Enc28CoreLib! 
     See new version at enc28coremerge branch! https://github.com/renatoaloi/EtherEncLib/tree/enc28coremerge 
 - New Commit with HTTP POST implemented!
 
-**Contributions Made by SKA**
+### Contributions Made by SKA
 
 - HTTP POST treatment
 - Code organization for GET treatment, also
@@ -47,7 +47,7 @@ Description :: HTTP 1.0/1.1 GET/POST Listener for web browsing integration.
 - Lots of Bug corrections
 - New read() function that deals with PROGMEM strings
 
-**REV 3.1**
+### REV 3.1
 
 - Consolidating SKA contribuitions
 - Finishing Enc28J60's 8K RAM TX Buffer for saving Arduino's RAM
