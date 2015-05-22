@@ -5,7 +5,7 @@
 
 This is the definitive library for using ENC28J60 hardware in Arduino platform!
 
-I have been developing this library for 2 years now. Just yesterday I managed to implement the last functionality: DMA copy for TX buffer, avoiding and saving Arduino's RAM!
+Full buffer compliant with Arduino Uno! Uses only 400 bytes from RAM! DMA copy for RXTX buffer, avoiding and saving Arduino's RAM!
 
 EtherEncLib is the only library for ENC28J60 that relays all its power from its internal buffer: 8K Dual Port RAM!
 
