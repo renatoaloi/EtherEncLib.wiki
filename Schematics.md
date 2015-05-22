@@ -1,6 +1,6 @@
-### Normal Usage
+### Normal Usage Wiring Table
 
-put diagram 1 here
+![Arduino and ENC28J60 wiring diagram](http://www.geeetech.com/wiki/images/d/d7/ENC-table.jpg)
 
 ### SD Card Usage
 
