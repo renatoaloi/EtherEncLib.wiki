@@ -21,3 +21,7 @@ So we have got to the end of first (master branch) version ...
 ### What is the enc28coremerge branch?
 Ok, starting the point we left at master branch story, I was not still using ENC28J60 hardware buffer!
 So, based on other project of mine, I wrote the necessary modifications to ripout every middleware buffer we got at first version.
+
+Ok! I have done it! Now I am using full 8k Buffer from ENC28J60 hardware.
+
+Arduino's RAM Consumption: 182 bytes (from 3 buffers)
